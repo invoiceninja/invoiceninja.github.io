@@ -278,20 +278,33 @@ instance and handle future updates and backups for you.
        server_name ninja.example.com;
        root /var/www/invoiceninja/public;
        index index.php index.html;
-       client_max_body_size 20M;
+            
+        client_max_body_size 32M;
 
-       location = /index.php {
-           include snippets/fastcgi-php.conf;
-           fastcgi_pass unix:/run/php/php8.3-fpm.sock;
-       }
 
-       location ~ \.php$ { return 403; }
+        location / {
+            try_files $uri $uri/ /index.php?$query_string;
+        }
 
-       location / {
-           try_files $uri $uri/ /index.php?$query_string;
-       }
+        if (!-e $request_filename) {
+            rewrite ^ /index.php last;
+        }
 
-       location ~ /\.ht { deny all; }
+        location = /index.php {
+            fastcgi_buffer_size 16k;
+            fastcgi_buffers 8 16k;
+            include snippets/fastcgi-php.conf;
+            fastcgi_pass unix:/run/php/php8.3-fpm.sock;
+        }
+
+        location ~ \.php$ {
+            return 403;
+        }
+
+        location ~ /\.ht {
+            deny all;
+        }
+
    }
    ```
 
