@@ -126,16 +126,16 @@ when your needs change.
 
 ## Server requirements
 
-- PHP 8.2 with: bcmath, ctype, imagick, soap, gd, mbstring, openssl, tokenizer,
+- PHP 8.3 with: bcmath, ctype, imagick, soap, gd, mbstring, openssl, tokenizer,
   xml, curl, zip, gmp, iconv, mysqli, intl, FPM (for nginx), and saxon (for
   e-invoice validation).
 - MySQL 5.7+ or MariaDB 10.3+, or a compatible managed MySQL tier.
 - nginx or Apache with HTTPS enabled.
 
 ```bash
-sudo apt install php8.2-bcmath php8.2-gmp php8.2-gd php8.2-mbstring \
-    php8.2-xml php8.2-curl php8.2-zip php8.2-mysql php8.2-fpm \
-    php8.2-imagick php8.2-soap php8.2-common php8.2-intl
+sudo apt install php8.3-bcmath php8.3-gmp php8.3-gd php8.3-mbstring \
+    php8.3-xml php8.3-curl php8.3-zip php8.3-mysql php8.3-fpm \
+    php8.3-imagick php8.3-soap php8.3-common php8.3-intl
 ```
 
 :::warning
@@ -267,7 +267,7 @@ instance and handle future updates and backups for you.
 
        location = /index.php {
            include snippets/fastcgi-php.conf;
-           fastcgi_pass unix:/run/php/php8.2-fpm.sock;
+           fastcgi_pass unix:/run/php/php8.3-fpm.sock;
        }
 
        location ~ \.php$ { return 403; }
