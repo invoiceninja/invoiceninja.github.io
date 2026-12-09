@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-user-guide/vendors" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.2">
+<title data-rh="true">Vendors | Invoice Ninja</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://invoiceninja.github.io/docs/user-guide/vendors"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Vendors | Invoice Ninja"><meta data-rh="true" name="description" content="Create and manage vendors, see how they connect to purchase orders and expenses, and review the settings that change vendor behaviour."><meta data-rh="true" property="og:description" content="Create and manage vendors, see how they connect to purchase orders and expenses, and review the settings that change vendor behaviour."><link data-rh="true" rel="icon" href="/img/favicon.png"><link data-rh="true" rel="canonical" href="https://invoiceninja.github.io/docs/user-guide/vendors"><link data-rh="true" rel="alternate" href="https://invoiceninja.github.io/docs/user-guide/vendors" hreflang="en"><link data-rh="true" rel="alternate" href="https://invoiceninja.github.io/docs/user-guide/vendors" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"User Guide","item":"https://invoiceninja.github.io/docs/user-guide/"},{"@type":"ListItem","position":2,"name":"Vendors","item":"https://invoiceninja.github.io/docs/user-guide/vendors"}]}</script><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300..700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&amp;display=swap"><link rel="stylesheet" href="/assets/css/styles.73014f63.css">
+<script src="/assets/js/runtime~main.142cc938.js" defer="defer"></script>
+<script src="/assets/js/main.560f3365.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/"><div class="navbar__logo"><img src="/img/logo-rounded.png" alt="Invoice Ninja" class="themedComponent_mlkZ themedComponent--light_NVdE"><img src="/img/logo-rounded.png" alt="Invoice Ninja" class="themedComponent_mlkZ themedComponent--dark_xIcU"></div><b class="navbar__title text--truncate"></b></a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/docs/user-guide">User Guide</a><a class="navbar__item navbar__link" href="/docs/hosted/hosted-quickstart">Hosted</a><a class="navbar__item navbar__link" href="/docs/self-host/self-host-installation">Self Host</a><a class="navbar__item navbar__link" href="/docs/developer-guide">Developer Guide</a><a class="navbar__item navbar__link" href="/docs/api-reference/invoice-ninja-api-reference">API Reference</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><a href="https://github.com/invoiceninja/invoiceninja" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><a href="https://app.invoicing.co" target="_blank" rel="noopener noreferrer" class="navbar__item navbar__link">Open App<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><div class="search_MQfR compact_R9dd"><form role="search" aria-label="Site search" class="form_Uyqm"><label class="srOnly_h_Zf" for=":Rspah:-query">Search guides and API reference</label><input id=":Rspah:-query" type="search" placeholder="Search guides and API…" autocomplete="off" value=""></form></div></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/docs/user-guide"><span class="categoryLinkLabel_W154">User Guide</span></a><button aria-label="Collapse sidebar category &#x27;User Guide&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide"><span class="linkLabel_WmDU">Get Started</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/faq"><span class="linkLabel_WmDU">Frequently Asked Questions</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/banking"><span class="linkLabel_WmDU">Banking</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/clients"><span class="linkLabel_WmDU">Clients</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/credits"><span class="linkLabel_WmDU">Credits</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/client-portal"><span class="linkLabel_WmDU">Client Portal</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/einvoicing"><span class="linkLabel_WmDU">E Invoicing</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/esignatures"><span class="linkLabel_WmDU">E-Signatures (DocuNinja)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/expenses"><span class="linkLabel_WmDU">Expenses</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/invoices"><span class="linkLabel_WmDU">Invoices</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/quotes"><span class="linkLabel_WmDU">Quotes</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/recurring-invoices"><span class="linkLabel_WmDU">Recurring Invoices</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/gateways"><span class="linkLabel_WmDU">Payment Gateways</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/products"><span class="linkLabel_WmDU">Products</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/payments"><span class="linkLabel_WmDU">Payments</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/projects"><span class="linkLabel_WmDU">Projects</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/purchase-orders"><span class="linkLabel_WmDU">Purchase Orders</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/quickbooks"><span class="linkLabel_WmDU">QuickBooks</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/tasks"><span class="linkLabel_WmDU">Tasks</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/basic-settings#tag_settings"><span class="linkLabel_WmDU">Tags</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/taxes"><span class="linkLabel_WmDU">Taxes</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/recurring-expenses"><span class="linkLabel_WmDU">Recurring Expenses</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/reports"><span class="linkLabel_WmDU">Reports</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/subscriptions"><span class="linkLabel_WmDU">Payment Links</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/transactions"><span class="linkLabel_WmDU">Transactions</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/docs/user-guide/vendors"><span class="linkLabel_WmDU">Vendors</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/basic-settings"><span class="linkLabel_WmDU">Basic Settings</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/docs/user-guide/advanced-settings"><span class="linkLabel_WmDU">Advanced Settings</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/docs/advanced-topics/email-customization"><span class="categoryLinkLabel_W154">Advanced Topics</span></a></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/docs/legal/license"><span class="categoryLinkLabel_W154">Legal</span></a></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_xLCN"><div class="docItemContainer_jfFK"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/docs/user-guide"><span>User Guide</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Vendors</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Vendors</h1></header><div class="row"><div class="col col--12 markdown"><p>A vendor is a person or business you buy from, the counterpart of a <a class="" href="/docs/user-guide/clients">client</a>. <a class="" href="/docs/user-guide/expenses">Expenses</a> and <a class="" href="/docs/user-guide/recurring-expenses">recurring expenses</a> can be linked to a vendor. This is optional. Every <a class="" href="/docs/user-guide/purchase-orders">purchase order</a> must be issued to a vendor.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="how-vendors-connect">How vendors connect to other modules<a href="#how-vendors-connect" class="hash-link" aria-label="Direct link to How vendors connect to other modules" title="Direct link to How vendors connect to other modules" translate="no">​</a></h2>
+<p>A vendor is the shared record behind purchase orders, expenses and recurring expenses. Those records use the vendor&#x27;s contacts for outgoing email and for access to the vendor portal.</p>
+<p><img decoding="async" loading="lazy" alt="A vendor connects to purchase orders, expenses and recurring expenses. Those records share vendor contacts, which receive notifications and use the vendor portal." src="/assets/images/vendors-relationships-7cc3b74ac7940fcd196ea12745e5d16e.svg" width="800" height="540" class="img_ev3q"></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Record or feature</th><th>How it links</th><th>What flows through</th><th>More information</th></tr></thead><tbody><tr><td><a class="" href="/docs/user-guide/purchase-orders">Purchase orders</a></td><td>A vendor is required on every purchase order.</td><td>The vendor currency is used on purchase order PDFs and reports. Public notes, terms and the footer can be copied onto a new purchase order when those fields are empty. Contacts with <strong>Send Email</strong> enabled receive the purchase order email and a portal invitation.</td><td><a href="#change-a-vendors-currency" class="">Change vendor currency</a>, <a href="#creating-and-editing-a-vendor" class="">Vendor fields</a></td></tr><tr><td><a class="" href="/docs/user-guide/expenses">Expenses</a></td><td>The <strong>Vendor</strong> field on an expense is optional.</td><td>When the expense is marked as paid, Invoice Ninja can email the vendor. If the expense is linked to a purchase order, the purchase order&#x27;s paid amount is also updated.</td><td><a href="#settings-that-affect-vendors" class="">Settings that affect vendors</a></td></tr><tr><td><a class="" href="/docs/user-guide/recurring-expenses">Recurring expenses</a></td><td>The <strong>Vendor</strong> field on a recurring expense is optional.</td><td>Each generated expense keeps the same vendor.</td><td><a class="" href="/docs/user-guide/expenses">Expenses</a></td></tr><tr><td>Vendor contacts</td><td>Stored on the vendor record.</td><td>Contacts receive purchase order emails and paid-expense notifications, and they sign in to the vendor portal. A saved purchase order has a <strong>View in Portal</strong> link for each contact.</td><td><a href="#creating-and-editing-a-vendor" class="">Vendor fields</a></td></tr><tr><td>Notifications</td><td>Sent to vendor contacts, not to the vendor record itself.</td><td>Purchase order emails use <strong>Send Email</strong> and <strong>CC Only</strong>. Paid-expense emails go to contacts who have <strong>Send Email</strong> enabled and an email address.</td><td><a href="#settings-that-affect-vendors" class="">Settings that affect vendors</a></td></tr><tr><td>Vendor portal</td><td>Vendor contacts sign in from a purchase order invitation or the <strong>View in Portal</strong> link.</td><td>Contacts can view that vendor&#x27;s purchase orders. They can upload documents on a purchase order when <strong>Vendor Document Upload</strong> is enabled. Public files on the vendor record can also be accessed in the portal.</td><td><a href="#documents" class="">Documents</a></td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="settings-that-affect-vendors">Settings that affect vendors<a href="#settings-that-affect-vendors" class="hash-link" aria-label="Direct link to Settings that affect vendors" title="Direct link to Settings that affect vendors" translate="no">​</a></h3>
+<p>These company and vendor settings change how vendors, their contacts and related records behave.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Setting</th><th>Path</th><th>Effect</th></tr></thead><tbody><tr><td><strong>Notify Vendor When Paid</strong></td><td><strong>Settings → Expense Settings</strong></td><td>Sends an email to the vendor when an expense linked to that vendor is marked as paid. The email goes to contacts who have <strong>Send Email</strong> enabled and an email address. This is off by default.</td></tr><tr><td><strong>Purchase Order</strong> email template</td><td><strong>Settings → Templates &amp; Reminders → Purchase Order</strong></td><td>The subject and body used when a purchase order is emailed to vendor contacts.</td></tr><tr><td><strong>Attach Documents</strong></td><td><strong>Settings → Email Settings</strong></td><td>When enabled, public documents on the paid expense are attached to the vendor notification email (hosted accounts need the Enterprise plan for documents).</td></tr><tr><td><strong>Vendor Document Upload</strong></td><td><strong>Settings → Client Portal → Settings</strong></td><td>Allows vendor contacts to upload documents on a purchase order in the vendor portal. This is off by default.</td></tr><tr><td><strong>Set Documents Public by Default</strong></td><td><strong>Settings → Company Details → Documents</strong></td><td>Controls whether new files on the vendor record are public, and therefore accessible in the vendor portal. See <a href="#documents" class="">Documents</a>.</td></tr><tr><td><strong>Purchase Order Terms</strong> and <strong>Purchase Order Footer</strong></td><td><strong>Settings → Company Details → Defaults</strong></td><td>Copied onto a new purchase order when the purchase order&#x27;s terms or footer are empty.</td></tr><tr><td>Purchase order design</td><td><strong>Settings → Invoice Design</strong></td><td>The <strong>Purchase Order</strong> design, plus the <strong>Vendor</strong> and <strong>Purchase Order</strong> tabs, control how vendor details appear on purchase order PDFs.</td></tr><tr><td>Vendor number pattern</td><td><strong>Settings → Generated Numbers → Vendors</strong></td><td>The pattern and counter used when a vendor number is generated automatically.</td></tr><tr><td>Vendor custom fields</td><td><strong>Settings → Custom Fields → Vendors</strong></td><td>Extra fields on the vendor form, under <strong>Additional Info → Custom Fields</strong>.</td></tr><tr><td><strong>Currency</strong>, <strong>Language</strong>, <strong>Public Notes</strong>, <strong>Send Email</strong> and <strong>CC Only</strong></td><td><strong>Vendors → Edit Vendor</strong></td><td>See <a href="#creating-and-editing-a-vendor" class="">Vendor fields</a>.</td></tr></tbody></table>
+<p><img decoding="async" loading="lazy" alt="Expense Settings with a callout on Notify Vendor When Paid." src="/assets/images/vendors-04-expense-settings-36a9206940b055af838cbe53bfb292c4.png" width="1888" height="1030" class="img_ev3q"></p>
+<ol>
+<li class=""><strong>Notify Vendor When Paid</strong>, under <strong>Settings → Expense Settings</strong>.</li>
+</ol>
+<p>A purchase order has no Mark Paid action. Convert the purchase order to an expense, then mark that expense as paid. If <strong>Notify Vendor When Paid</strong> is enabled, Invoice Ninja can then email the vendor&#x27;s contacts.</p>
+<p><img decoding="async" loading="lazy" alt="A purchase order is converted to an expense. When that expense is marked as paid, the Notify Vendor When Paid email can be sent to vendor contacts." src="/assets/images/vendors-po-to-paid-flow-860a4d4a75736116894179524725c39d.svg" width="800" height="200" class="img_ev3q"></p>
+<p><img decoding="async" loading="lazy" alt="Purchase order arrow menu with callouts on the menu, Convert to Expense and Vendor Portal." src="/assets/images/vendors-06-po-actions-e4d006ba0dcdaacbcde84ae14ac82540.png" width="1888" height="1030" class="img_ev3q"></p>
+<ol>
+<li class="">Open the arrow menu next to <strong>Save</strong>.</li>
+<li class="">Choose <strong>Convert to Expense</strong> to create an expense from the purchase order.</li>
+<li class=""><strong>Vendor Portal</strong> opens the vendor portal for this purchase order.</li>
+</ol>
+<p><img decoding="async" loading="lazy" alt="Client Portal settings with a callout on Vendor Document Upload." src="/assets/images/vendors-05-portal-upload-ff4f3d07f106c119c52b839612a64e59.png" width="1888" height="1030" class="img_ev3q"></p>
+<ol>
+<li class=""><strong>Vendor Document Upload</strong>, under <strong>Settings → Client Portal → Settings</strong>.</li>
+</ol>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="creating-vendors">Create a vendor<a href="#creating-vendors" class="hash-link" aria-label="Direct link to Create a vendor" title="Direct link to Create a vendor" translate="no">​</a></h2>
+<p>Go to <strong>Vendors</strong> and click <strong>New Vendor</strong>. You can also click the <strong>+</strong> next to <strong>Vendors</strong> in the left menu, choose <strong>+ → Expense → Vendor</strong> in the top bar, or select <strong>New Vendor</strong> from the vendor dropdown when creating an expense or a purchase order.</p>
+<p><img decoding="async" loading="lazy" alt="Vendor list with a callout on the New Vendor button." src="/assets/images/vendors-01-list-46b3c7a68cee5d253472e2889451d6f0.png" width="1888" height="1030" class="img_ev3q"></p>
+<ol>
+<li class="">Click <strong>New Vendor</strong>.</li>
+</ol>
+<p>Vendors can also be imported (see <a class="" href="/docs/advanced-topics/import-and-export">Import and Export</a>) or created through Zapier, Make, APISync, or the <a href="https://invoiceninja.github.io/docs/api-reference/invoice-ninja-api-reference" target="_blank" rel="noopener noreferrer" class="">API</a>.</p>
+<p>If <strong>Name</strong> is left empty, the vendor is displayed using the primary contact&#x27;s name, or the primary contact&#x27;s email if that name is also empty.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="vendor-module-view">Vendor list<a href="#vendor-module-view" class="hash-link" aria-label="Direct link to Vendor list" title="Direct link to Vendor list" translate="no">​</a></h2>
+<p>Select <strong>Vendors</strong> in the left menu to open the vendor list. You can sort by column, add or remove columns with <strong>Columns</strong>, search with <strong>Filter</strong>, import vendors with <strong>Import</strong>, and include archived or deleted vendors with the <strong>Lifecycle</strong> filter (<strong>Active</strong>, <strong>Archived</strong> or <strong>Deleted</strong>, then <strong>Apply</strong>).</p>
+<p>Each row has an <strong>Actions</strong> menu with <strong>Edit</strong>, <strong>Add Comment</strong>, <strong>Merge</strong>, <strong>Archive</strong> and <strong>Delete</strong>.</p>
+<p><a id="actions-dropdown" class="anchorTargetStickyNavbar_Vzrq"></a></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="change-a-vendors-currency">Change vendor currency<a href="#change-a-vendors-currency" class="hash-link" aria-label="Direct link to Change vendor currency" title="Direct link to Change vendor currency" translate="no">​</a></h2>
+<p>Navigate to <strong>Vendors → Edit Vendor → Additional Info → Settings → Currency</strong> to change the vendor currency.</p>
+<p>If no currency is set, the company&#x27;s currency is used. Purchase order PDFs and purchase order reports use the vendor&#x27;s current currency, so changing it can affect how existing purchase orders are displayed and reported.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="archive-a-vendor">Archive, delete and restore<a href="#archive-a-vendor" class="hash-link" aria-label="Direct link to Archive, delete and restore" title="Direct link to Archive, delete and restore" translate="no">​</a></h2>
+<p><a id="common-tasks" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="delete-a-vendor" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="restore-an-archived-vendor" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="purge-a-vendor" class="anchorTargetStickyNavbar_Vzrq"></a></p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Action</th><th>Effect</th><th>Reversible</th></tr></thead><tbody><tr><td><strong>Archive</strong></td><td>Hides the vendor from the default list. Related purchase orders and expenses are not archived.</td><td>Yes, with <strong>Restore</strong></td></tr><tr><td><strong>Delete</strong></td><td>Hides the vendor from the default list. Related purchase orders and expenses are not deleted. Purchase order reports and dashboard expense totals omit activity linked to a deleted vendor.</td><td>Yes, with <strong>Restore</strong></td></tr></tbody></table>
+<p>Use <strong>Archive</strong> to hide a vendor without changing report totals. Use <strong>Delete</strong> when purchase order reports and dashboard expense totals should omit that vendor&#x27;s activity.</p>
+<p>Vendors cannot be purged. A deleted vendor can be restored.</p>
+<p>To archive or delete a vendor, choose <strong>Archive</strong> or <strong>Delete</strong> from the arrow menu next to <strong>Edit Vendor</strong>, or from the <strong>Actions</strong> menu on the vendor list. That arrow menu also includes <strong>Add Comment</strong> and <strong>Merge</strong>.</p>
+<p>To restore a deleted vendor, set the <strong>Lifecycle</strong> filter to <strong>Deleted</strong>, then choose <strong>Restore</strong> from the row <strong>Actions</strong> menu or from the arrow menu on the vendor.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="merge-vendors">Merge vendors<a href="#merge-vendors" class="hash-link" aria-label="Direct link to Merge vendors" title="Direct link to Merge vendors" translate="no">​</a></h2>
+<p>Administrators can merge two vendor records from the row <strong>Actions</strong> menu, or from the arrow menu next to <strong>Edit Vendor</strong>. Purchase orders, expenses, recurring expenses, contacts, documents and related activity move to the vendor you keep. The other vendor is permanently removed. Contacts with a matching or empty email are not kept as duplicates.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="viewing-a-vendor">View a vendor<a href="#viewing-a-vendor" class="hash-link" aria-label="Direct link to View a vendor" title="Direct link to View a vendor" translate="no">​</a></h2>
+<p>Select a vendor in the list to open the record. The page shows <strong>Details</strong>, <strong>Address</strong> and <strong>Contacts</strong>, with tabs for <strong>Purchase Orders</strong>, <strong>Expenses</strong>, <strong>Recurring Expenses</strong>, <strong>Activity</strong> and <strong>Documents</strong>.</p>
+<p><img decoding="async" loading="lazy" alt="Vendor record with a callout on the Purchase Orders, Expenses, Recurring Expenses, Activity and Documents tabs." src="/assets/images/vendors-03-view-tabs-2855809f010a611614479177168abaa0.png" width="1888" height="1030" class="img_ev3q"></p>
+<ol>
+<li class="">The vendor record tabs: <strong>Purchase Orders</strong>, <strong>Expenses</strong>, <strong>Recurring Expenses</strong>, <strong>Activity</strong> and <strong>Documents</strong>.</li>
+</ol>
+<ul>
+<li class=""><a id="purchase-orders" class="anchorTargetStickyNavbar_Vzrq"></a><strong>Purchase Orders</strong>: every <a class="" href="/docs/user-guide/purchase-orders">purchase order</a> issued to this vendor.</li>
+<li class=""><a id="expenses" class="anchorTargetStickyNavbar_Vzrq"></a><strong>Expenses</strong>: <a class="" href="/docs/user-guide/expenses">expenses</a> linked to this vendor. Linking an expense to a vendor is optional.</li>
+<li class=""><a id="recurring-expenses" class="anchorTargetStickyNavbar_Vzrq"></a><strong>Recurring Expenses</strong>: <a class="" href="/docs/user-guide/recurring-expenses">recurring expenses</a> linked to this vendor.</li>
+<li class=""><strong>Activity</strong>: a log of changes to the vendor.</li>
+<li class=""><a id="documents" class="anchorTargetStickyNavbar_Vzrq"></a><strong>Documents</strong>: files stored on the vendor record. The tab has an upload area and a table of Name, Date, Type and Size. It does not include a public or private control for individual files.</li>
+</ul>
+<p>New files are public by default when <strong>Settings → Company Details → Documents → Set Documents Public by Default</strong> is enabled (the default). Public documents can be accessed by the vendor&#x27;s contacts in the vendor portal. If that company setting is turned off, new files are not accessible in the vendor portal. On hosted Invoice Ninja, uploading documents requires the Enterprise plan. Self-hosted installations include this feature.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="creating-and-editing-a-vendor">Vendor fields<a href="#creating-and-editing-a-vendor" class="hash-link" aria-label="Direct link to Vendor fields" title="Direct link to Vendor fields" translate="no">​</a></h2>
+<p><a id="details" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="address" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="contacts" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="additional-info" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="settings" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="notes" class="anchorTargetStickyNavbar_Vzrq"></a>
+<a id="custom-fields" class="anchorTargetStickyNavbar_Vzrq"></a></p>
+<p>Most fields are optional. <strong>Currency</strong>, <strong>Language</strong>, <strong>Public Notes</strong> and <strong>Private Notes</strong> are under <strong>Additional Info → Settings</strong>. Custom fields appear on the <strong>Additional Info → Custom Fields</strong> tab.</p>
+<p><img decoding="async" loading="lazy" alt="Create vendor form with callouts on Name, Contacts and Currency." src="/assets/images/vendors-02-new-form-489ba8a54fbe61e61bb8a7c0c7a7fc9c.png" width="1888" height="1030" class="img_ev3q"></p>
+<ol>
+<li class=""><strong>Name</strong>. If left empty, the vendor is displayed using the primary contact&#x27;s name, or the primary contact&#x27;s email if that name is also empty.</li>
+<li class=""><strong>Contacts</strong>.</li>
+<li class=""><strong>Currency</strong>, under <strong>Additional Info → Settings</strong>.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Field</th><th>Behaviour</th></tr></thead><tbody><tr><td><strong>Number</strong></td><td>Generated automatically if you leave it empty. Number patterns are configured under <strong>Settings → Generated Numbers → Vendors</strong>.</td></tr><tr><td><strong>Assigned User</strong></td><td>A team member can view and edit a vendor they are assigned to, or that they created, even if they do not have permission to view or edit all vendors.</td></tr><tr><td><strong>Currency</strong></td><td>See <a href="#change-a-vendors-currency" class="">Change vendor currency</a>.</td></tr><tr><td><strong>Language</strong></td><td>Used for purchase order PDFs and emails, and for expense payment notifications sent to the vendor. If unset, the company&#x27;s language is used.</td></tr><tr><td><strong>Public Notes</strong></td><td>Copied onto a new purchase order when the purchase order&#x27;s public notes are empty. Later changes to the vendor notes do not update existing purchase orders.</td></tr><tr><td><strong>Private Notes</strong></td><td>Visible in the admin portal. They are not included on purchase order PDFs.</td></tr><tr><td><strong>Send Email</strong> (contact)</td><td>Contacts with <strong>Send Email</strong> enabled, and <strong>CC Only</strong> disabled, receive a purchase order invitation and are included when the purchase order is emailed. If no contact is set to receive the email, an invitation is still created for the primary contact.</td></tr><tr><td><strong>CC Only</strong> (contact)</td><td>The contact is copied on the email (up to four addresses) instead of receiving their own invitation.</td></tr><tr><td><strong>Custom Fields</strong></td><td>Fields configured under <strong>Settings → Custom Fields → Vendors</strong> appear on the vendor form.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="related-documentation">Related documentation<a href="#related-documentation" class="hash-link" aria-label="Direct link to Related documentation" title="Direct link to Related documentation" translate="no">​</a></h2>
+<ul>
+<li class=""><a class="" href="/docs/user-guide/clients">Clients</a></li>
+<li class=""><a class="" href="/docs/user-guide/expenses">Expenses</a></li>
+<li class=""><a class="" href="/docs/user-guide/recurring-expenses">Recurring Expenses</a></li>
+<li class=""><a class="" href="/docs/user-guide/purchase-orders">Purchase Orders</a></li>
+<li class=""><a class="" href="/docs/advanced-topics/import-and-export">Import and Export</a></li>
+<li class=""><a href="https://invoiceninja.github.io/docs/api-reference/invoice-ninja-api-reference" target="_blank" rel="noopener noreferrer" class="">API Documentation</a></li>
+</ul></div></div></div><div class="row"><div class="col col--12"><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-edit-meta-row"><div class="col noPrint_WFHX"><a href="https://github.com/invoiceninja/invoiceninja.github.io/tree/v5-rework/docs/user-guide/vendors.md" target="_blank" rel="noopener noreferrer" class="theme-edit-this-page"><svg fill="currentColor" height="20" width="20" viewBox="0 0 40 40" class="iconEdit_Z9Sw" aria-hidden="true"><g><path d="m34.5 11.7l-3 3.1-6.3-6.3 3.1-3q0.5-0.5 1.2-0.5t1.1 0.5l3.9 3.9q0.5 0.4 0.5 1.1t-0.5 1.2z m-29.5 17.1l18.4-18.5 6.3 6.3-18.4 18.4h-6.3v-6.2z"></path></g></svg>Edit this page</a></div><div class="col lastUpdated_JAkA"><span class="theme-last-updated">Last updated<!-- --> on <b><time datetime="2026-11-26T08:45:31.000Z" itemprop="dateModified">Nov 26, 2026</time></b></span></div></div></footer></div></div></article><div class="row"><div class="col col--12"><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/docs/user-guide/transactions"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Transactions</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/docs/user-guide/basic-settings"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Basic Settings</div></a></nav></div></div></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#how-vendors-connect" class="table-of-contents__link toc-highlight">How vendors connect to other modules</a><ul><li><a href="#settings-that-affect-vendors" class="table-of-contents__link toc-highlight">Settings that affect vendors</a></li></ul></li><li><a href="#creating-vendors" class="table-of-contents__link toc-highlight">Create a vendor</a></li><li><a href="#vendor-module-view" class="table-of-contents__link toc-highlight">Vendor list</a></li><li><a href="#change-a-vendors-currency" class="table-of-contents__link toc-highlight">Change vendor currency</a></li><li><a href="#archive-a-vendor" class="table-of-contents__link toc-highlight">Archive, delete and restore</a></li><li><a href="#merge-vendors" class="table-of-contents__link toc-highlight">Merge vendors</a></li><li><a href="#viewing-a-vendor" class="table-of-contents__link toc-highlight">View a vendor</a></li><li><a href="#creating-and-editing-a-vendor" class="table-of-contents__link toc-highlight">Vendor fields</a></li><li><a href="#related-documentation" class="table-of-contents__link toc-highlight">Related documentation</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Docs</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/docs/user-guide">User Guide</a></li><li class="footer__item"><a class="footer__link-item" href="/docs/self-host/self-host-installation">Self Host</a></li><li class="footer__item"><a class="footer__link-item" href="/docs/api-reference/invoice-ninja-api-reference">API Reference</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Community</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://forum.invoiceninja.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">Forum<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://invoiceninja.slack.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">Slack<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">More</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://github.com/invoiceninja/invoiceninja" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://www.invoiceninja.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">Website<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Copyright © 2026 Invoice Ninja. All rights reserved.</div></div></div></footer></div>
+</body>
+</html>
