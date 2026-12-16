@@ -211,6 +211,17 @@ automated updates and backups once the web server and database are running.
         </div>
     </div>
     <div class="card-panel rounded-xl border border-slate-200 p-5 flex h-full flex-col gap-3 bg-white shadow-sm">
+        <h4 class="text-xl font-semibold">Debian 13 (Trixie)</h4>
+        <p class="text-sm text-slate-600">Dros’ tutorial plus a management script for updates, backups, and general deployments.</p>
+        <div class="card-cta pt-4">
+            <a class="card-btn card-btn-primary"
+               href="https://github.com/DrDBanner/inmanage/blob/main/docs/tutorials/install_invoiceninja_debian13_trixie_vm.md" target="_blank" rel="noopener noreferrer">
+               Open guide
+               <img src="/assets/images/icons/ArrowRight.svg" alt="" aria-hidden="true">
+            </a>
+        </div>
+    </div>
+    <div class="card-panel rounded-xl border border-slate-200 p-5 flex h-full flex-col gap-3 bg-white shadow-sm">
         <h4 class="text-xl font-semibold">Debian 12 (Bookworm)</h4>
         <p class="text-sm text-slate-600">Dros’ tutorial plus a management script for updates, backups, and general deployments.</p>
         <div class="card-cta pt-4">
